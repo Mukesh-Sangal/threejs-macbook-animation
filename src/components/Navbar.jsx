@@ -1,24 +1,24 @@
-import React from 'react'; 
- import {navLinks} from '../constants'
+
+import { navLinks } from '../constants'
 const Navbar = () => {
     return (
         <header>
             <nav>
                 <img src="/logo.svg" alt='apple logo' />
                 <ul>
-                     {navLinks.map(({ label }) => ( 
+                    {navLinks.map(({ label }) => (
                         <li key={label}>
                             <a href={label}>{label}</a>
                         </li>
-                    
+
                     ))}
                 </ul>
                 <div className='flex-center gap-3'>
                     <button>
-                        <img src="./search.svg" alt="search"/>
+                        <img src="./search.svg" alt="search" />
                     </button>
                     <button>
-                        <img src="./cart.svg" alt="Cart"/>
+                        <img src="./cart.svg" alt="Cart" />
                     </button>
                 </div>
             </nav>
