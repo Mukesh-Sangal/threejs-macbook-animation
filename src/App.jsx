@@ -1,12 +1,13 @@
-import React from 'react';
+
+import Hero from './components/Hero.jsx';
+import  Navbar from './components/Navbar.jsx'
 
 function App() {
     return (
-        <div>
-            <h1 class="text-3xl font-bold underline">
-                Hello world!
-            </h1>
-        </div>
+        <main>
+            <Navbar />
+            <Hero/>
+        </main>
     );
 }
 
