@@ -1,14 +1,18 @@
 
 import Hero from './components/Hero.jsx';
-import Navbar  from './components/Navbar.jsx'
+import Navbar from './components/Navbar.jsx'
 import ProductViewer from './components/ProductViewer.jsx';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/all';
+
+gsap.registerPlugin(ScrollTrigger);
 
 function App() {
     return (
         <main>
             <Navbar />
-            <Hero/>
-            <ProductViewer/>
+            <Hero />
+            <ProductViewer />
         </main>
     );
 }
